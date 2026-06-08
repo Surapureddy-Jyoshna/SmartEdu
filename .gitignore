@@ -1,0 +1,80 @@
+# Dependencies
+/node_modules
+/node_modules/*
+**/node_modules
+**/node_modules/*
+
+# Build files
+/build
+/dist
+/.next
+/out
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+report.html
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# React / Build tools
+package-lock.json
+yarn.lock
+*.tsbuildinfo
+
+# Testing
+/coverage
+.nyc_output
+
+# Misc
+.cache
+.temp
+.tmp
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+
+# Secret files
+*.pem
+*.key
+*.crt
+.secrets
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# React refresh
+/react-refresh
